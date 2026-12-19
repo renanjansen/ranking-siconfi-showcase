@@ -1,0 +1,39 @@
+[
+    {
+        "codigo": "EX_D2_001",
+        "dimensao": 2,
+        "exercicio_inicio": 2026,
+        "esferas_aplicaveis": ["M", "E", "DF"],
+        "periodicidade": "mensal",
+        "titulo": "Exemplo sintético — Natureza devedora do Ativo (respeitando retificadoras)",
+        "parametros": {
+            "prefixos_conta": ["1"],
+            "natureza_esperada": "D",
+            "contas_retificadoras": ["1.2.3.8"]
+        }
+    },
+    {
+        "codigo": "EX_D2_002",
+        "dimensao": 2,
+        "exercicio_inicio": 2026,
+        "esferas_aplicaveis": ["M", "E", "DF"],
+        "periodicidade": "mensal",
+        "titulo": "Exemplo sintético — Natureza credora do Passivo",
+        "parametros": {
+            "prefixos_conta": ["2"],
+            "natureza_esperada": "C"
+        }
+    },
+    {
+        "codigo": "EX_D3_003",
+        "dimensao": 3,
+        "exercicio_inicio": 2026,
+        "esferas_aplicaveis": ["E", "DF"],
+        "periodicidade": "mensal",
+        "titulo": "Exemplo sintético — Regra exclusiva estadual (não aplicável a municípios)",
+        "parametros": {
+            "prefixos_conta": ["2.1"],
+            "natureza_esperada": "C"
+        }
+    }
+]

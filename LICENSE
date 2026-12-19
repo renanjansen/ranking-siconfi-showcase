@@ -1,0 +1,15 @@
+Copyright (c) 2026 Ranking SICONFI. Todos os direitos reservados.
+
+LICENÇA RESTRITIVA DE VITRINE (PROPRIETARY SHOWCASE LICENSE)
+
+Este repositório contém exclusivamente um recorte demonstrativo e educacional
+da arquitetura do motor de regras da plataforma comercial Ranking SICONFI.
+
+1. É permitida apenas a visualização e avaliação técnica do código-fonte aqui
+   publicado para fins de portfólio e demonstração comercial.
+2. É estritamente proibido copiar, redistribuir, modificar, sublicenciar,
+   hospedar ou utilizar este código, no todo ou em parte, em produtos
+   comerciais ou não comerciais sem autorização prévia por escrito do titular.
+3. O núcleo completo da plataforma, catálogo integral de regras, conectores
+   de ingestão, camada multi-tenant e interface SaaS permanecem proprietários
+   e fechados.
